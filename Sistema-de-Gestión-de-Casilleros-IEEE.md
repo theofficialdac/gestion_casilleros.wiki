@@ -1,40 +1,51 @@
-## Descripción del Sistema
+## Introducción
 
-Este sistema proporciona una plataforma integral para la gestión de casilleros de IEEE en la Universidad de Chile, facilitando a los estudiantes y personal la reserva y gestión de espacios de almacenamiento, así como la participación en actividades y eventos de la rama estudiantil.
+Este sistema proporciona una solución integral para la gestión de casilleros dentro de la Rama Estudiantil IEEE de la Universidad de Chile. Diseñado para facilitar la reserva de casilleros, participación en eventos de IEEE y mejorar la interacción entre los estudiantes y la administración. Nuestro objetivo es ofrecer una plataforma eficiente y segura que integre autenticación robusta y funciones interactivas.
 
-## Funcionalidades Principales
+## Registro y Autenticación de Usuarios
 
-### Registro y Autenticación de Usuarios
+### Funcionalidades de Autenticación
 
-- **Registro de Usuario**: Los usuarios pueden registrarse utilizando su correo electrónico, Google, Apple o Facebook. Durante el registro, deben proporcionar su nombre, apellido, RUT, correo electrónico y su relación con la universidad.
-- **Autenticación**: Los usuarios pueden iniciar sesión utilizando sus credenciales registradas o a través de OAuth con Google, Apple o Facebook.
+#### Múltiples Opciones de Inicio de Sesión
+- **Registro Directo y Social**: Los usuarios pueden registrarse e iniciar sesión usando su correo electrónico tradicional o mediante plataformas como Google, Apple y Facebook para simplificar el acceso.
+- **Compleción de Perfil**: Tras el registro, los usuarios deben completar su perfil, que incluye:
+  - Nombre y apellido.
+  - RUT, único para cada usuario.
+  - Correo electrónico.
+  - Relación con la universidad (categorías como estudiante, funcionario, etc.).
+  - Especialidad o carrera (campo opcional, para análisis interno).
 
-### Gestión de Casilleros
+### Perfil de Usuario
+- **Gestión de Información**: Los usuarios pueden actualizar su información de perfil excepto nombre, apellido y RUT que solo pueden ser modificados por administradores.
+- **Acceso a Contratos y Certificados**: Visualización y acceso a contratos activos, históricos y certificados de participación en eventos de IEEE.
 
-- **Visualización de Disponibilidad**: Los casilleros disponibles se muestran en la interfaz, permitiendo a los usuarios ver los que están ocupados y los disponibles.
-- **Reserva de Casilleros**: Los usuarios pueden reservar casilleros disponibles ingresando al sistema. La reserva está sujeta a autenticación y validación de la cuenta del usuario.
-- **Contratos de Arrendamiento**: Al seleccionar un casillero, los usuarios pueden elegir entre contratos semestrales o anuales, revisar y aceptar los términos del contrato generado automáticamente basado en su información de perfil.
+## Gestión de Casilleros
 
-### Integración con Actividades de IEEE
+### Visualización y Reserva de Casilleros
+- **Consulta de Disponibilidad**: Los casilleros se presentan en una interfaz interactiva, mostrando los disponibles y ocupados en tiempo real.
+- **Proceso de Reserva**: Selección de casilleros seguida por la elección del período de arrendamiento (semestral o anual).
 
-- **Participación en Eventos**: Los usuarios pueden inscribirse para participar en talleres, charlas y otros eventos con aforo limitado.
-- **Gestión de Voluntariados y Membresías**: Los usuarios pueden optar por ser voluntarios o miembros, necesitando registrar su número de membresía de IEEE si eligen ser miembros.
+### Contratos y Pagos
+- **Automatización de Contratos**: Generación dinámica de contratos en LaTeX, pre-rellenados con datos del usuario y detalles del casillero.
+- **Modalidades de Pago**: Incluye opciones de transferencia bancaria, efectivo y, potencialmente, pago directo a través de integración con plataformas de pago.
+- **Verificación de Pagos**: Administración recibe notificaciones para validar los pagos antes de formalizar el arriendo.
 
-### Sistema de Pago y Notificaciones
+## Participación en Actividades IEEE
 
-- **Opciones de Pago**: Los pagos pueden realizarse mediante transferencia directa o en efectivo. Se envían notificaciones a los administradores para verificar y confirmar el pago antes de activar el arriendo.
-- **Certificados y Confirmaciones**: Los usuarios reciben certificados oficiales de IEEE por su participación y pueden acceder a estos y a los contratos desde su perfil.
+- **Registro en Eventos**: Inscripción a través de la plataforma para talleres, charlas y otros eventos, incluyendo la opción de recibir actualizaciones por correo electrónico.
+- **Roles de Voluntariado y Membresía**: Oportunidades para unirse como voluntario o miembro activo, incluyendo la necesidad de ingresar un número de membresía para los miembros oficiales.
 
-### Contacto y Soporte
+## Comunicación y Soporte
 
-- **Contacto Directo**: Los usuarios registrados pueden contactar directamente con la administración a través de la plataforma, facilitando la gestión de consultas y solicitudes.
-- **Formulario de Contacto General**: Los no usuarios pueden enviar mensajes a través de un formulario disponible en la plataforma.
+- **Contacto Directo**: Interfaz para usuarios registrados para enviar consultas directamente, lo que facilita la resolución rápida de problemas o preguntas.
+- **Formulario de Contacto General**: Para no usuarios que necesiten comunicarse con la administración.
 
-## Arquitectura Técnica
+## Detalles Técnicos
 
-- **Frontend**: Desarrollado en HTML, CSS y JavaScript.
-- **Backend**: Implementado usando Django para manejar la lógica del servidor, autenticación y operaciones de la base de datos.
-- **Base de Datos**: PostgreSQL, utilizado para almacenar datos de usuarios, casilleros, contratos y participaciones en eventos.
+### Arquitectura del Sistema
+- **Frontend**: Implementado con HTML5, CSS3, y JavaScript.
+- **Backend**: Desarrollado con Django, maneja la lógica del servidor, autenticación y base de datos.
+- **Base de Datos**: Utiliza PostgreSQL para gestionar todos los datos operativos y de usuarios.
 
 ## Instalación y Configuración
 
